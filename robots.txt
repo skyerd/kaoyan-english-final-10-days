@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skyerd.github.io/kaoyan-english-final-10-days/sitemap.xml
